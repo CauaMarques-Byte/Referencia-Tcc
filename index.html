@@ -4,128 +4,174 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Referências do TCC</title>
-<meta name="description" content="Referências bibliográficas do Trabalho de Conclusão de Curso.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%239b1c31' d='M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.4 2.5h1.8c.8-1.3 2.3-2.5 4.4-2.5 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z'/%3E%3C/svg%3E">
+<meta name="description" content="Referências bibliográficas do Trabalho de Conclusão de Curso em Farmácia.">
+<meta name="theme-color" content="#08463a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b6b55' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 3h14c0 4.4-3.1 7-7 7S5 7.4 5 3z'/%3E%3Cpath d='M12 10v10M8 21h8'/%3E%3Cpath d='M9.5 11.5c3.5.8 3.5 2.7 0 3.5s-3 2.7 1 3.3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #faf7f2;
+    --bg: #f3f7f5;
     --surface: #ffffff;
-    --ink: #1d1a17;
-    --muted: #6b645c;
-    --line: #e7e0d6;
-    --accent: #9b1c31;
-    --accent-soft: #f6e7e9;
-    --chip: #f1ece4;
-    --shadow: 0 1px 2px rgba(40, 20, 10, .05), 0 6px 20px rgba(40, 20, 10, .05);
+    --ink: #10231e;
+    --muted: #5b6e68;
+    --line: #dbe6e1;
+    --green: #0b6b55;
+    --green-deep: #08463a;
+    --green-soft: #e2f1eb;
+    --cardio: #c2304a;
+    --on-green: #ffffff;
+    --shadow: 0 1px 2px rgba(8, 50, 40, .06), 0 8px 24px rgba(8, 50, 40, .06);
+    --c-interv: #0b6b55;
+    --c-diretriz: #2f5d9e;
+    --c-epi: #b0700f;
+    --c-fisio: #c2304a;
+    --c-revisao: #6b4fa0;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #151312;
-      --surface: #1e1b19;
-      --ink: #eee8e1;
-      --muted: #a69d93;
-      --line: #322d29;
-      --accent: #ef7b8c;
-      --accent-soft: #3a2026;
-      --chip: #2a2623;
+      --bg: #0b1412; --surface: #121f1c; --ink: #e5efeb; --muted: #93a8a1; --line: #22352f;
+      --green: #4cc29f; --green-deep: #0a3a30; --green-soft: #173129; --cardio: #f07a8d; --on-green: #062a22;
       --shadow: none;
+      --c-interv: #4cc29f; --c-diretriz: #7ea8ea; --c-epi: #e4a94c; --c-fisio: #f07a8d; --c-revisao: #b59cf0;
     }
   }
   :root[data-theme="dark"] {
-    --bg: #151312; --surface: #1e1b19; --ink: #eee8e1; --muted: #a69d93;
-    --line: #322d29; --accent: #ef7b8c; --accent-soft: #3a2026; --chip: #2a2623; --shadow: none;
+    --bg: #0b1412; --surface: #121f1c; --ink: #e5efeb; --muted: #93a8a1; --line: #22352f;
+    --green: #4cc29f; --green-deep: #0a3a30; --green-soft: #173129; --cardio: #f07a8d; --on-green: #062a22;
+    --shadow: none;
+    --c-interv: #4cc29f; --c-diretriz: #7ea8ea; --c-epi: #e4a94c; --c-fisio: #f07a8d; --c-revisao: #b59cf0;
   }
 
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-    line-height: 1.5;
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.5;
   }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 16px; }
 
-  header { padding: 48px 0 28px; }
-  .eyebrow {
-    display: inline-flex; align-items: center; gap: 8px;
-    font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
-    color: var(--accent);
+  /* ---------- Cabeçalho ---------- */
+  .hero {
+    position: relative; overflow: hidden; color: #fff;
+    background: linear-gradient(150deg, #06372d 0%, #08463a 45%, #0b6b55 100%);
   }
-  .eyebrow svg { width: 16px; height: 16px; }
+  .hero::before {
+    /* padrão de moléculas (hexágonos) */
+    content: ""; position: absolute; inset: 0; opacity: .13; pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='104' viewBox='0 0 120 104' fill='none' stroke='white' stroke-width='1.4'%3E%3Cpath d='M30 8l26 15v30L30 68 4 53V23z'/%3E%3Cpath d='M56 23l26-15 26 15'/%3E%3Cpath d='M30 68v26'/%3E%3Ccircle cx='30' cy='8' r='3' fill='white'/%3E%3Ccircle cx='56' cy='53' r='3' fill='white'/%3E%3Ccircle cx='82' cy='8' r='3' fill='white'/%3E%3Ccircle cx='30' cy='94' r='3' fill='white'/%3E%3C/svg%3E");
+    background-size: 180px auto; background-position: right -40px top -20px;
+    mask-image: linear-gradient(100deg, transparent 25%, #000 85%);
+    -webkit-mask-image: linear-gradient(100deg, transparent 25%, #000 85%);
+  }
+  .hero .wrap { position: relative; padding-top: 44px; padding-bottom: 64px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .seal {
+    width: 46px; height: 46px; border-radius: 50%; flex: none;
+    display: grid; place-items: center;
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.28);
+  }
+  .seal svg { width: 26px; height: 26px; }
+  .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; opacity: .9; }
+  .eyebrow small { display: block; font-weight: 500; letter-spacing: .04em; text-transform: none; font-size: 13px; opacity: .8; margin-top: 2px; }
   h1 {
-    font-family: "Fraunces", Georgia, serif;
-    font-weight: 650;
-    font-size: clamp(32px, 8vw, 48px);
-    line-height: 1.05;
-    letter-spacing: -.02em;
-    margin: 14px 0 12px;
+    font-family: "Fraunces", Georgia, serif; font-weight: 650;
+    font-size: clamp(36px, 9vw, 54px); line-height: 1; letter-spacing: -.02em;
+    margin: 26px 0 12px;
   }
-  .subtitle { color: var(--muted); font-size: 16px; margin: 0; max-width: 56ch; }
-  .meta { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip {
-    background: var(--chip); color: var(--muted);
-    font-size: 13px; padding: 4px 10px; border-radius: 999px;
+  .subtitle { margin: 0; max-width: 54ch; font-size: 16.5px; opacity: .88; }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 26px; max-width: 520px; }
+  .stat {
+    background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.18);
+    border-radius: 14px; padding: 10px 12px;
   }
+  .stat b { display: block; font-family: "Fraunces", Georgia, serif; font-size: 24px; line-height: 1.1; font-weight: 650; }
+  .stat span { font-size: 12.5px; opacity: .85; line-height: 1.25; display: block; margin-top: 2px; }
+  .ecg { position: absolute; left: 0; right: 0; bottom: 10px; height: 46px; width: 100%; }
+  .ecg path {
+    fill: none; stroke: #ff9aab; stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round;
+    stroke-dasharray: 2600; stroke-dashoffset: 2600; animation: draw 2.6s .3s ease-out forwards;
+    filter: drop-shadow(0 0 4px rgba(255, 120, 140, .55));
+  }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
 
+  /* ---------- Barra de busca e filtros ---------- */
   .toolbar {
     position: sticky; top: 0; z-index: 5;
-    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
     backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-    padding: 12px 0; border-bottom: 1px solid var(--line);
+    border-bottom: 1px solid var(--line); padding: 12px 0 10px;
   }
   .search {
-    display: flex; align-items: center; gap: 10px;
-    background: var(--surface); border: 1px solid var(--line);
-    border-radius: 12px; padding: 0 14px; height: 46px;
+    display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 14px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
   }
-  .search:focus-within { border-color: var(--accent); }
+  .search:focus-within { border-color: var(--green); box-shadow: 0 0 0 3px color-mix(in srgb, var(--green) 18%, transparent); }
   .search svg { width: 18px; height: 18px; color: var(--muted); flex: none; }
-  .search input {
-    flex: 1; min-width: 0; border: 0; outline: 0; background: transparent;
-    color: var(--ink); font: inherit; font-size: 16px;
-  }
+  .search input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; color: var(--ink); font: inherit; font-size: 16px; }
   .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
+  .filters {
+    display: flex; gap: 8px; margin-top: 10px; overflow-x: auto; scrollbar-width: none;
+    padding-bottom: 2px; -webkit-overflow-scrolling: touch;
+  }
+  .filters::-webkit-scrollbar { display: none; }
+  .filter {
+    flex: none; display: inline-flex; align-items: center; gap: 7px;
+    font: 500 13px/1 "Inter", system-ui, sans-serif; color: var(--ink);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+    padding: 8px 12px; cursor: pointer;
+  }
+  .filter i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+  .filter em { font-style: normal; color: var(--muted); font-size: 12px; }
+  .filter[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: var(--on-green); }
+  .filter[aria-pressed="true"] em { color: inherit; opacity: .8; }
+  .filter[aria-pressed="true"] i { background: currentColor; }
 
-  ol.refs { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 12px; counter-reset: none; }
+  /* ---------- Referências ---------- */
+  ol.refs { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 12px; }
   .ref {
-    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
-    padding: 16px 16px 14px; box-shadow: var(--shadow);
-    display: grid; grid-template-columns: 34px 1fr; gap: 4px 12px;
+    position: relative; overflow: hidden;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+    padding: 16px 18px 14px 22px; box-shadow: var(--shadow);
   }
+  .ref::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--c); }
   .ref.flash { animation: flash 1.6s ease; }
-  @keyframes flash { 0%, 40% { border-color: var(--accent); background: var(--accent-soft); } }
-  .num {
-    font-family: "Fraunces", Georgia, serif; font-weight: 650; font-size: 18px;
-    color: var(--accent); line-height: 1.55; text-align: right;
+  @keyframes flash { 0%, 40% { box-shadow: 0 0 0 2px var(--green); } }
+  .ref-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+  /* número em forma de cápsula */
+  .capsule {
+    display: inline-flex; border-radius: 999px; overflow: hidden; font-size: 12px; font-weight: 600; line-height: 1;
+    border: 1.5px solid var(--c);
   }
+  .capsule .l { background: var(--c); color: var(--surface); padding: 6px 9px 6px 11px; font-variant-numeric: tabular-nums; }
+  .capsule .r { color: var(--c); padding: 6px 11px 6px 9px; background: color-mix(in srgb, var(--c) 9%, var(--surface)); }
+  .tag {
+    font-size: 11.5px; font-weight: 600; letter-spacing: .02em; color: var(--muted);
+    border: 1px dashed var(--line); border-radius: 999px; padding: 4px 9px;
+  }
+  .year { margin-left: auto; font-family: "Fraunces", Georgia, serif; font-weight: 650; font-size: 18px; color: var(--muted); }
   .text {
-    font-family: "Source Serif 4", Georgia, serif; font-size: 17px; line-height: 1.55;
+    font-family: "Source Serif 4", Georgia, serif; font-size: 17px; line-height: 1.58;
     overflow-wrap: anywhere; margin: 0;
   }
   .text b { font-weight: 600; }
-  .text mark { background: var(--accent-soft); color: inherit; border-radius: 3px; padding: 0 1px; }
-  .actions { grid-column: 2; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .text mark { background: color-mix(in srgb, var(--green) 22%, transparent); color: inherit; border-radius: 3px; padding: 0 1px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
   .btn {
     display: inline-flex; align-items: center; gap: 6px;
-    font: 500 13px/1 "Inter", system-ui, sans-serif;
-    padding: 8px 12px; border-radius: 999px; cursor: pointer; text-decoration: none;
-    border: 1px solid var(--line); background: transparent; color: var(--ink);
+    font: 600 13px/1 "Inter", system-ui, sans-serif; text-decoration: none; cursor: pointer;
+    padding: 9px 13px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--ink);
   }
   .btn svg { width: 14px; height: 14px; }
-  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-  :root[data-theme="dark"] .btn.primary { color: #1a0e10; }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn.primary { color: #1a0e10; } }
+  .btn.primary { background: var(--green); border-color: var(--green); color: var(--on-green); }
   .btn:active { transform: scale(.97); }
-
   .empty { text-align: center; color: var(--muted); padding: 40px 0; display: none; }
 
-  footer { color: var(--muted); font-size: 13px; text-align: center; padding: 40px 0 56px; }
-  footer button { background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: 0; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 44px 0 56px; }
+  footer .mark { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--green-soft); color: var(--green); margin-bottom: 10px; }
+  footer .mark svg { width: 22px; height: 22px; }
+  footer button { display: block; margin: 12px auto 0; background: none; border: 0; color: var(--green); font: 600 13px "Inter", sans-serif; cursor: pointer; }
 
   .toast {
     position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px);
@@ -135,26 +181,49 @@
   .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
   @media (max-width: 480px) {
-    header { padding-top: 32px; }
-    .ref { grid-template-columns: 1fr; padding: 14px; }
-    .num { text-align: left; font-size: 15px; }
-    .actions { grid-column: 1; }
+    .hero .wrap { padding-top: 32px; padding-bottom: 58px; }
+    .stat { padding: 9px 10px; }
+    .stat b { font-size: 21px; }
+    .stat b.range { font-size: 15.5px; line-height: 1.55; white-space: nowrap; }
     .text { font-size: 16px; }
+    .ref { padding: 14px 14px 12px 18px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ecg path { animation: none; stroke-dashoffset: 0; }
   }
 </style>
 </head>
 <body>
-<header class="wrap">
-  <span class="eyebrow">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.4 2.5h1.8c.8-1.3 2.3-2.5 4.4-2.5 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>
-    Trabalho de Conclusão de Curso
-  </span>
-  <h1>Referências</h1>
-  <p class="subtitle">Atuação do farmacêutico no cuidado ao paciente com insuficiência cardíaca. Toque em uma referência para abrir o artigo original.</p>
-  <div class="meta">
-    <span class="chip" id="total"></span>
-    <span class="chip">Normas ABNT</span>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">
+        <!-- Taça de Hígia, símbolo da Farmácia -->
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 3h14c0 4.4-3.1 7-7 7S5 7.4 5 3z"/>
+          <path d="M12 10v10M8 21h8"/>
+          <path d="M9.4 11.6c3.6.7 3.6 2.6 0 3.4-3.2.8-2.6 2.6 1.2 3.1"/>
+          <path d="M15.6 5.2c-1.5-1.3-3.4-.3-3.1 1.3"/>
+        </svg>
+      </span>
+      <div class="eyebrow">Farmácia<small>Trabalho de Conclusão de Curso</small></div>
+    </div>
+
+    <h1>Referências</h1>
+    <p class="subtitle">Atuação do farmacêutico no cuidado ao paciente com insuficiência cardíaca. Toque em uma referência para abrir o artigo original.</p>
+
+    <div class="stats">
+      <div class="stat"><b id="sTotal">20</b><span>referências</span></div>
+      <div class="stat"><b id="sInterv">14</b><span>estudos de intervenção</span></div>
+      <div class="stat"><b id="sRange" class="range">1998–2026</b><span>período</span></div>
+    </div>
   </div>
+
+  <!-- traçado de eletrocardiograma -->
+  <svg class="ecg" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 30 H180 l10 -6 l10 6 H230 l6 6 l10 -34 l9 40 l7 -12 H300 l14 -8 l14 8 H520 l10 -6 l10 6 H570 l6 6 l10 -34 l9 40 l7 -12 H640 l14 -8 l14 8 H860 l10 -6 l10 6 H910 l6 6 l10 -34 l9 40 l7 -12 H980 l14 -8 l14 8 H1200"/>
+  </svg>
 </header>
 
 <div class="toolbar">
@@ -164,6 +233,7 @@
       <input id="q" type="search" placeholder="Buscar autor, ano, revista…" autocomplete="off" aria-label="Buscar nas referências">
       <span class="count" id="count"></span>
     </label>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por tipo de estudo"></div>
   </div>
 </div>
 
@@ -173,53 +243,71 @@
 </main>
 
 <footer class="wrap">
+  <span class="mark" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 3h14c0 4.4-3.1 7-7 7S5 7.4 5 3z"/><path d="M12 10v10M8 21h8"/>
+      <path d="M9.4 11.6c3.6.7 3.6 2.6 0 3.4-3.2.8-2.6 2.6 1.2 3.1"/><path d="M15.6 5.2c-1.5-1.3-3.4-.3-3.1 1.3"/>
+    </svg>
+  </span>
+  <div>Farmácia · Trabalho de Conclusão de Curso</div>
+  <div>Referências conforme ABNT NBR 6023</div>
   <button type="button" id="top">Voltar ao topo ↑</button>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-// Cada referência: texto em ABNT (a revista/fonte fica entre <b></b>) e o link para o original.
+// Categorias (tema de cada referência)
+const CATS = {
+  interv:   { label: "Cuidado farmacêutico", color: "var(--c-interv)" },
+  diretriz: { label: "Diretriz clínica",     color: "var(--c-diretriz)" },
+  epi:      { label: "Epidemiologia",        color: "var(--c-epi)" },
+  fisio:    { label: "Fisiopatologia",       color: "var(--c-fisio)" },
+  revisao:  { label: "Revisão sistemática",  color: "var(--c-revisao)" }
+};
+
+// Cada referência: texto em ABNT (revista/fonte entre <b></b>), link para o original,
+// categoria e ano. ecr: true quando o título informa que é ensaio randomizado.
 const REFS = [
-  { t: "BOUVY, M. L. et al. Effect of a pharmacist-led intervention on diuretic compliance in heart failure patients: a randomized controlled study. <b>Journal of Cardiac Failure</b>, v. 9, n. 5, p. 404-411, 2003. DOI: 10.1054/s1071-9164(03)00130-1.",
+  { c: "interv", y: 2003, ecr: true, t: "BOUVY, M. L. et al. Effect of a pharmacist-led intervention on diuretic compliance in heart failure patients: a randomized controlled study. <b>Journal of Cardiac Failure</b>, v. 9, n. 5, p. 404-411, 2003. DOI: 10.1054/s1071-9164(03)00130-1.",
     url: "https://doi.org/10.1054/s1071-9164(03)00130-1" },
-  { t: "BRASIL. Ministério da Saúde. <b>Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida</b>. Brasília, DF: Ministério da Saúde, 2024. Disponível em: https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file. Acesso em: 24 out. 2026.",
+  { c: "diretriz", y: 2024, t: "BRASIL. Ministério da Saúde. <b>Protocolo Clínico e Diretrizes Terapêuticas da Insuficiência Cardíaca com Fração de Ejeção Reduzida</b>. Brasília, DF: Ministério da Saúde, 2024. Disponível em: https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file. Acesso em: 24 out. 2026.",
     url: "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-de-insuficiencia-cardiaca/@@display-file/file" },
-  { t: "BUCCI, C. et al. Pharmacist's contribution in a heart function clinic: patient perception and medication appropriateness. <b>Canadian Journal of Cardiology</b>, v. 19, n. 4, p. 391-396, 2003. Disponível em: https://pubmed.ncbi.nlm.nih.gov/12704485/. Acesso em: 30 out. 2026.",
+  { c: "interv", y: 2003, t: "BUCCI, C. et al. Pharmacist's contribution in a heart function clinic: patient perception and medication appropriateness. <b>Canadian Journal of Cardiology</b>, v. 19, n. 4, p. 391-396, 2003. Disponível em: https://pubmed.ncbi.nlm.nih.gov/12704485/. Acesso em: 30 out. 2026.",
     url: "https://pubmed.ncbi.nlm.nih.gov/12704485/" },
-  { t: "COMITÊ COORDENADOR DA DIRETRIZ DE INSUFICIÊNCIA CARDÍACA. Diretriz Brasileira de Insuficiência Cardíaca Crônica e Aguda. <b>Arquivos Brasileiros de Cardiologia</b>, v. 111, n. 3, p. 436-539, 2018. Disponível em: https://pubmed.ncbi.nlm.nih.gov/30379264/. Acesso em: 27 out. 2026.",
+  { c: "diretriz", y: 2018, t: "COMITÊ COORDENADOR DA DIRETRIZ DE INSUFICIÊNCIA CARDÍACA. Diretriz Brasileira de Insuficiência Cardíaca Crônica e Aguda. <b>Arquivos Brasileiros de Cardiologia</b>, v. 111, n. 3, p. 436-539, 2018. Disponível em: https://pubmed.ncbi.nlm.nih.gov/30379264/. Acesso em: 27 out. 2026.",
     url: "https://pubmed.ncbi.nlm.nih.gov/30379264/" },
-  { t: "DEL CARLO, C. H. et al. Desenvolvimento sistêmico da insuficiência cardíaca. <b>Revista da Sociedade de Cardiologia do Estado de São Paulo</b>, v. 17, n. 3, p. 222-231, 2007. Disponível em: https://docs.bvsalud.org/biblioref/2021/09/429185/desenvolvimento-sistemico-da-insuficiencia-cardiaca.pdf. Acesso em: 24 out. 2026.",
+  { c: "fisio", y: 2007, t: "DEL CARLO, C. H. et al. Desenvolvimento sistêmico da insuficiência cardíaca. <b>Revista da Sociedade de Cardiologia do Estado de São Paulo</b>, v. 17, n. 3, p. 222-231, 2007. Disponível em: https://docs.bvsalud.org/biblioref/2021/09/429185/desenvolvimento-sistemico-da-insuficiencia-cardiaca.pdf. Acesso em: 24 out. 2026.",
     url: "https://docs.bvsalud.org/biblioref/2021/09/429185/desenvolvimento-sistemico-da-insuficiencia-cardiaca.pdf" },
-  { t: "EGGINK, R. N. et al. The effect of a clinical pharmacist discharge service on medication discrepancies in patients with heart failure. <b>Pharmacy World &amp; Science</b>, v. 32, n. 6, p. 759-766, 2010. DOI: 10.1007/s11096-010-9433-6.",
+  { c: "interv", y: 2010, t: "EGGINK, R. N. et al. The effect of a clinical pharmacist discharge service on medication discrepancies in patients with heart failure. <b>Pharmacy World &amp; Science</b>, v. 32, n. 6, p. 759-766, 2010. DOI: 10.1007/s11096-010-9433-6.",
     url: "https://doi.org/10.1007/s11096-010-9433-6" },
-  { t: "GATTIS, W. A. et al. Reduction in heart failure events by the addition of a clinical pharmacist to the heart failure management team: results of the Pharmacist in Heart Failure Assessment Recommendation and Monitoring (PHARM) Study. <b>Archives of Internal Medicine</b>, v. 159, n. 16, p. 1939-1945, 1999. DOI: 10.1001/archinte.159.16.1939.",
+  { c: "interv", y: 1999, t: "GATTIS, W. A. et al. Reduction in heart failure events by the addition of a clinical pharmacist to the heart failure management team: results of the Pharmacist in Heart Failure Assessment Recommendation and Monitoring (PHARM) Study. <b>Archives of Internal Medicine</b>, v. 159, n. 16, p. 1939-1945, 1999. DOI: 10.1001/archinte.159.16.1939.",
     url: "https://doi.org/10.1001/archinte.159.16.1939" },
-  { t: "GBD 2023 HEART FAILURE COLLABORATORS. Global, regional, and national burden of heart failure, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023. <b>JAMA Cardiology</b>, 2026. Publicação on-line em 30 set. 2026. DOI: 10.1001/jamacardio.2026.4068.",
+  { c: "epi", y: 2026, t: "GBD 2023 HEART FAILURE COLLABORATORS. Global, regional, and national burden of heart failure, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023. <b>JAMA Cardiology</b>, 2026. Publicação on-line em 30 set. 2026. DOI: 10.1001/jamacardio.2026.4068.",
     url: "https://doi.org/10.1001/jamacardio.2026.4068" },
-  { t: "HEIDENREICH, P. A. et al. 2022 AHA/ACC/HFSA guideline for the management of heart failure: a report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. <b>Circulation</b>, v. 145, n. 18, p. e895-e1032, 2022. Disponível em: https://pubmed.ncbi.nlm.nih.gov/35363499/. Acesso em: 27 out. 2026.",
+  { c: "diretriz", y: 2022, t: "HEIDENREICH, P. A. et al. 2022 AHA/ACC/HFSA guideline for the management of heart failure: a report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. <b>Circulation</b>, v. 145, n. 18, p. e895-e1032, 2022. Disponível em: https://pubmed.ncbi.nlm.nih.gov/35363499/. Acesso em: 27 out. 2026.",
     url: "https://pubmed.ncbi.nlm.nih.gov/35363499/" },
-  { t: "HOLLAND, R. et al. Effectiveness of visits from community pharmacists for patients with heart failure: HeartMed randomised controlled trial. <b>BMJ</b>, v. 334, n. 7603, p. 1098, 2007. DOI: 10.1136/bmj.39164.568183.AE.",
+  { c: "interv", y: 2007, ecr: true, t: "HOLLAND, R. et al. Effectiveness of visits from community pharmacists for patients with heart failure: HeartMed randomised controlled trial. <b>BMJ</b>, v. 334, n. 7603, p. 1098, 2007. DOI: 10.1136/bmj.39164.568183.AE.",
     url: "https://doi.org/10.1136/bmj.39164.568183.AE" },
-  { t: "LÓPEZ CABEZAS, C. et al. Ensayo clínico aleatorizado de un programa de atención farmacéutica al alta frente a seguimiento habitual en pacientes con insuficiencia cardiaca. <b>Farmacia Hospitalaria</b>, v. 30, n. 6, p. 328-342, 2006. DOI: 10.1016/S1130-6343(06)74004-1.",
+  { c: "interv", y: 2006, ecr: true, t: "LÓPEZ CABEZAS, C. et al. Ensayo clínico aleatorizado de un programa de atención farmacéutica al alta frente a seguimiento habitual en pacientes con insuficiencia cardiaca. <b>Farmacia Hospitalaria</b>, v. 30, n. 6, p. 328-342, 2006. DOI: 10.1016/S1130-6343(06)74004-1.",
     url: "https://doi.org/10.1016/S1130-6343(06)74004-1" },
-  { t: "MONTERO-LLORENTE, B. et al. Impact of pharmaceutical care on hospital readmissions for heart failure: a randomised trial. <b>European Journal of Hospital Pharmacy</b>, v. 32, n. 2, p. 126-131, 2025. DOI: 10.1136/ejhpharm-2024-004218.",
+  { c: "interv", y: 2025, ecr: true, t: "MONTERO-LLORENTE, B. et al. Impact of pharmaceutical care on hospital readmissions for heart failure: a randomised trial. <b>European Journal of Hospital Pharmacy</b>, v. 32, n. 2, p. 126-131, 2025. DOI: 10.1136/ejhpharm-2024-004218.",
     url: "https://doi.org/10.1136/ejhpharm-2024-004218" },
-  { t: "MURRAY, M. D. et al. Pharmacist intervention to improve medication adherence in heart failure: a randomized trial. <b>Annals of Internal Medicine</b>, v. 146, n. 10, p. 714-725, 2007. DOI: 10.7326/0003-4819-146-10-200705150-00005.",
+  { c: "interv", y: 2007, ecr: true, t: "MURRAY, M. D. et al. Pharmacist intervention to improve medication adherence in heart failure: a randomized trial. <b>Annals of Internal Medicine</b>, v. 146, n. 10, p. 714-725, 2007. DOI: 10.7326/0003-4819-146-10-200705150-00005.",
     url: "https://doi.org/10.7326/0003-4819-146-10-200705150-00005" },
-  { t: "ROBLEK, T. et al. Clinical-pharmacist intervention reduces clinically relevant drug-drug interactions in patients with heart failure: a randomized, double-blind, controlled trial. <b>International Journal of Cardiology</b>, v. 203, p. 647-652, 2016. DOI: 10.1016/j.ijcard.2015.10.206.",
+  { c: "interv", y: 2016, ecr: true, t: "ROBLEK, T. et al. Clinical-pharmacist intervention reduces clinically relevant drug-drug interactions in patients with heart failure: a randomized, double-blind, controlled trial. <b>International Journal of Cardiology</b>, v. 203, p. 647-652, 2016. DOI: 10.1016/j.ijcard.2015.10.206.",
     url: "https://doi.org/10.1016/j.ijcard.2015.10.206" },
-  { t: "SADIK, A.; YOUSIF, M.; MCELNAY, J. C. Pharmaceutical care of patients with heart failure. <b>British Journal of Clinical Pharmacology</b>, v. 60, n. 2, p. 183-193, 2005. DOI: 10.1111/j.1365-2125.2005.02387.x.",
+  { c: "interv", y: 2005, t: "SADIK, A.; YOUSIF, M.; MCELNAY, J. C. Pharmaceutical care of patients with heart failure. <b>British Journal of Clinical Pharmacology</b>, v. 60, n. 2, p. 183-193, 2005. DOI: 10.1111/j.1365-2125.2005.02387.x.",
     url: "https://doi.org/10.1111/j.1365-2125.2005.02387.x" },
-  { t: "SAKTHONG, P.; BOONYANUWAT, W. Impact of pharmacist-led pharmaceutical care on health-related and pharmaceutical therapy-related quality of life in patients with heart failure: a randomized controlled trial. <b>Research in Social and Administrative Pharmacy</b>, v. 20, n. 11, p. 1058-1063, 2024. DOI: 10.1016/j.sapharm.2024.08.003.",
+  { c: "interv", y: 2024, ecr: true, t: "SAKTHONG, P.; BOONYANUWAT, W. Impact of pharmacist-led pharmaceutical care on health-related and pharmaceutical therapy-related quality of life in patients with heart failure: a randomized controlled trial. <b>Research in Social and Administrative Pharmacy</b>, v. 20, n. 11, p. 1058-1063, 2024. DOI: 10.1016/j.sapharm.2024.08.003.",
     url: "https://doi.org/10.1016/j.sapharm.2024.08.003" },
-  { t: "SCHULZ, M. et al. Pharmacy-based interdisciplinary intervention for patients with chronic heart failure: results of the PHARM-CHF randomized controlled trial. <b>European Journal of Heart Failure</b>, v. 21, n. 8, p. 1012-1021, 2019. DOI: 10.1002/ejhf.1503.",
+  { c: "interv", y: 2019, ecr: true, t: "SCHULZ, M. et al. Pharmacy-based interdisciplinary intervention for patients with chronic heart failure: results of the PHARM-CHF randomized controlled trial. <b>European Journal of Heart Failure</b>, v. 21, n. 8, p. 1012-1021, 2019. DOI: 10.1002/ejhf.1503.",
     url: "https://doi.org/10.1002/ejhf.1503" },
-  { t: "SCHUMACHER, P. M. et al. The evidence for pharmacist care in outpatients with heart failure: a systematic review and meta-analysis. <b>ESC Heart Failure</b>, v. 8, n. 5, p. 3566-3576, 2021. Disponível em: https://pubmed.ncbi.nlm.nih.gov/34240570/. Acesso em: 27 out. 2026.",
+  { c: "revisao", y: 2021, t: "SCHUMACHER, P. M. et al. The evidence for pharmacist care in outpatients with heart failure: a systematic review and meta-analysis. <b>ESC Heart Failure</b>, v. 8, n. 5, p. 3566-3576, 2021. Disponível em: https://pubmed.ncbi.nlm.nih.gov/34240570/. Acesso em: 27 out. 2026.",
     url: "https://pubmed.ncbi.nlm.nih.gov/34240570/" },
-  { t: "STEWART, S.; PEARSON, S.; HOROWITZ, J. D. Effects of a home-based intervention among patients with congestive heart failure discharged from acute hospital care. <b>Archives of Internal Medicine</b>, v. 158, n. 10, p. 1067-1072, 1998. DOI: 10.1001/archinte.158.10.1067.",
+  { c: "interv", y: 1998, t: "STEWART, S.; PEARSON, S.; HOROWITZ, J. D. Effects of a home-based intervention among patients with congestive heart failure discharged from acute hospital care. <b>Archives of Internal Medicine</b>, v. 158, n. 10, p. 1067-1072, 1998. DOI: 10.1001/archinte.158.10.1067.",
     url: "https://doi.org/10.1001/archinte.158.10.1067" },
-  { t: "VARMA, S. et al. Pharmaceutical care of patients with congestive heart failure: interventions and outcomes. <b>Pharmacotherapy</b>, v. 19, n. 7, p. 860-869, 1999. DOI: 10.1592/phco.19.10.860.31565.",
+  { c: "interv", y: 1999, t: "VARMA, S. et al. Pharmaceutical care of patients with congestive heart failure: interventions and outcomes. <b>Pharmacotherapy</b>, v. 19, n. 7, p. 860-869, 1999. DOI: 10.1592/phco.19.10.860.31565.",
     url: "https://doi.org/10.1592/phco.19.10.860.31565" }
 ];
 
@@ -227,22 +315,52 @@ const $ = (s) => document.querySelector(s);
 const list = $("#list"), q = $("#q"), count = $("#count"), empty = $("#empty"), toast = $("#toast");
 const plain = (html) => { const d = document.createElement("div"); d.innerHTML = html; return d.textContent; };
 const norm = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const pad = (n) => String(n).padStart(2, "0");
 const icons = {
   open: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>',
   copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>'
 };
 
-$("#total").textContent = REFS.length + " referências";
+// Números do cabeçalho
+const years = REFS.map(r => r.y);
+$("#sTotal").textContent = REFS.length;
+$("#sInterv").textContent = REFS.filter(r => r.c === "interv").length;
+$("#sRange").textContent = Math.min(...years) + "–" + Math.max(...years);
 
+// Filtros
+let activeCat = "all";
+const filtersEl = $("#filters");
+const mkFilter = (key, label, color, n) =>
+  `<button type="button" class="filter" data-cat="${key}" aria-pressed="${key === "all"}" style="--c:${color}">` +
+  (key === "all" ? "" : "<i></i>") + label + ` <em>${n}</em></button>`;
+filtersEl.innerHTML = mkFilter("all", "Todas", "var(--green)", REFS.length) +
+  Object.entries(CATS)
+    .map(([k, v]) => [k, v, REFS.filter(r => r.c === k).length])
+    .filter(([, , n]) => n > 0)
+    .map(([k, v, n]) => mkFilter(k, v.label, v.color, n)).join("");
+filtersEl.addEventListener("click", (e) => {
+  const b = e.target.closest(".filter"); if (!b) return;
+  activeCat = b.dataset.cat;
+  filtersEl.querySelectorAll(".filter").forEach(x => x.setAttribute("aria-pressed", x === b));
+  filter();
+});
+
+// Lista
 REFS.forEach((r, i) => {
   r.plain = plain(r.t);
-  r.key = norm(r.plain);
+  r.key = norm(r.plain + " " + CATS[r.c].label + (r.ecr ? " ensaio clinico randomizado ecr" : ""));
+  const cat = CATS[r.c];
   const li = document.createElement("li");
   li.className = "ref";
   li.id = "ref-" + (i + 1);
-  const label = r.url.includes("doi.org") ? "Abrir DOI" : r.url.includes("pubmed") ? "Abrir no PubMed" : "Abrir documento";
+  li.style.setProperty("--c", cat.color);
+  const label = r.url.includes("doi.org") ? "Abrir DOI" : r.url.includes("pubmed") ? "Ver no PubMed" : "Abrir documento";
   li.innerHTML =
-    '<span class="num">' + (i + 1) + '</span>' +
+    '<div class="ref-head">' +
+      '<span class="capsule"><span class="l">' + pad(i + 1) + '</span><span class="r">' + cat.label + '</span></span>' +
+      (r.ecr ? '<span class="tag" title="Ensaio clínico randomizado">ECR</span>' : '') +
+      '<span class="year">' + r.y + '</span>' +
+    '</div>' +
     '<p class="text">' + r.t + '</p>' +
     '<div class="actions">' +
       '<a class="btn primary" href="' + r.url + '" target="_blank" rel="noopener">' + icons.open + label + '</a>' +
@@ -254,10 +372,8 @@ REFS.forEach((r, i) => {
 });
 
 function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
-
 function highlight(r, term) {
   if (!term) { r.textEl.innerHTML = r.t; return; }
-  // Destaca o termo buscado sem quebrar o <b> da revista
   const parts = r.t.split(/(<[^>]+>)/);
   const re = new RegExp("(" + escapeRe(term) + ")", "gi");
   r.textEl.innerHTML = parts.map(p => p.startsWith("<") ? p : p.replace(re, "<mark>$1</mark>")).join("");
@@ -268,32 +384,26 @@ function filter() {
   const term = norm(raw);
   let shown = 0;
   REFS.forEach(r => {
-    const ok = !term || r.key.includes(term);
+    const ok = (activeCat === "all" || r.c === activeCat) && (!term || r.key.includes(term));
     r.el.style.display = ok ? "" : "none";
     if (ok) { shown++; highlight(r, raw); }
   });
-  count.textContent = term ? shown + "/" + REFS.length : "";
+  count.textContent = (term || activeCat !== "all") ? shown + "/" + REFS.length : "";
   empty.style.display = shown ? "none" : "block";
 }
 q.addEventListener("input", filter);
 
 let tt;
 function showToast(msg) {
-  toast.textContent = msg;
-  toast.classList.add("show");
-  clearTimeout(tt);
-  tt = setTimeout(() => toast.classList.remove("show"), 1800);
+  toast.textContent = msg; toast.classList.add("show");
+  clearTimeout(tt); tt = setTimeout(() => toast.classList.remove("show"), 1800);
 }
-
 list.addEventListener("click", async (e) => {
-  const b = e.target.closest("[data-copy]");
-  if (!b) return;
+  const b = e.target.closest("[data-copy]"); if (!b) return;
   const text = REFS[+b.dataset.copy].plain;
-  try {
-    await navigator.clipboard.writeText(text);
-  } catch {
-    const ta = document.createElement("textarea");
-    ta.value = text; document.body.appendChild(ta); ta.select();
+  try { await navigator.clipboard.writeText(text); }
+  catch {
+    const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
     try { document.execCommand("copy"); } catch {}
     ta.remove();
   }
